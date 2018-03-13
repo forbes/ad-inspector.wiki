@@ -1,5 +1,3 @@
-## Charles Setup
-
 ### Add Charles root certificate and trust it
 The OS X section of their documentation:
 
